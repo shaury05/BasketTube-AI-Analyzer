@@ -1,0 +1,7 @@
+youtube-transcript-api
+openai
+langchain
+chromadb
+tiktoken
+jupyter
+python-dotenv
